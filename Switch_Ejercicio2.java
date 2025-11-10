@@ -1,0 +1,52 @@
+import java.util.Scanner;
+
+public class Switch_Ejercicio2{
+	public static void main(String[]args){
+		char respuesta;
+		String cuatrimestre="\0";
+		Scanner sc=new Scanner(System.in);
+		System.out.println("\nEste programa muestra el cuatrimestre que cursa un alumno.\n");
+		System.out.println("¿Desea iniciar el programa? (S/N)\n");
+		respuesta=sc.next().charAt(0);
+		if((respuesta!='N')&&(respuesta!='n')&&(respuesta!='S')&&(respuesta!='s')){
+			System.out.println("\nLa opción ingrasada no es valida.");
+		}
+		if((respuesta=='S')||(respuesta=='s')){
+			System.out.println("\nUniversidad Tecnológica Emiliano Zapata del Estado de Morelos\n");
+			System.out.println("Seleccione la opción que corresponda al cuatrimestre que cursa:\n");
+			System.out.println("1) Primer cuatrimestre");
+			System.out.println("2) Segundo cuatrimestre");
+			System.out.println("3) Tercer cuatrimestre");
+			System.out.println("4) Cuarto cuatrimestre");
+			System.out.println("5) Quinto cuatrimestre");
+			System.out.println("6) Sexto cuatrimestre\n");
+			respuesta=sc.next().charAt(0);
+			if((respuesta!='1')&&(respuesta!='2')&&(respuesta!='3')&&(respuesta!='4')&&(respuesta!='5')&&(respuesta!='6')){
+				System.out.println("\nLa opción seleccionada no es valida.");
+			}
+			switch(respuesta){
+				case '1':
+					cuatrimestre="primer";
+					break;
+				case '2':
+					cuatrimestre="segundo";
+					break;
+				case '3':
+					cuatrimestre="tercer";
+					break;
+				case '4':
+					cuatrimestre="cuarto";
+					break;
+				case '5':
+					cuatrimestre="quinto";
+					break;
+				case '6':
+					cuatrimestre="sexto";
+					break;
+			}
+			if((respuesta=='1')||(respuesta=='2')||(respuesta=='3')||(respuesta=='4')||(respuesta=='5')||(respuesta=='6')){
+				System.out.println("\nUsted cursa el "+cuatrimestre+" cuatrimestre.");
+			}
+		}
+	}
+}
